@@ -1,0 +1,6 @@
+{
+  "name": "ATLAS",
+  "description": "Project ATLAS is a smart AI companion featuring real-time conversational intelligence with Gemini, offline Room storage, an active memory vault (tracking personal info, skills, goals), an interactive progress dashboard, and custom timeline milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
